@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diana</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+      color: #333;
+      animation: fadeIn 2s ease-in-out;
+    }
+    header {
+      background-color: rgba(0,0,0,0.7);
+      color: white;
+      padding: 20px;
+      text-align: center;
+      animation: slideIn 2s ease-out;
+    }
+    h1 {
+      margin: 0;
+      font-size: 3em;
+      animation: bounce 2s infinite alternate;
+    }
+    section {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+      animation: fadeInUp 2s ease;
+    }
+    h2 {
+      color: #4A90E2;
+    }
+    p {
+      line-height: 1.6;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: rgba(0,0,0,0.7);
+      color: white;
+      margin-top: 20px;
+      animation: fadeIn 3s;
+    }
+    /* Animaciones */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes slideIn {
+      from { transform: translateY(-100%); }
+      to { transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+      from { transform: translateY(30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    @keyframes bounce {
+      from { transform: translateY(0); }
+      to { transform: translateY(-15px); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Diana</h1>
+  </header>
+
+  <section>
+    <h2>🦶 Cálculo de la Edad de las Huellas de Acahualinca</h2>
+    <p>Se usó el decaimiento radiactivo del carbono-14 para estimar la edad. 
+    La vida media del C-14 es de 5730 años y las huellas conservaban el 77.45% del carbono original.</p>
+    <p><b>Resultado:</b> La edad estimada de las huellas es de <b>2112 años</b>.</p>
+  </section>
+
+  <section>
+    <h2>🕵️‍♂️ Cálculo de la Hora de Muerte (Ley de Enfriamiento de Newton)</h2>
+    <p>Con mediciones de temperatura del cuerpo (79.5°F a las 9:18 PM, y 78.0°F una hora después), 
+    se determinó la constante de enfriamiento y el tiempo desde la muerte.</p>
+    <p><b>Resultado:</b> La muerte ocurrió aproximadamente a las <b>2:35 AM</b>.</p>
+  </section>
+
+  <footer>
+    <p>🌐 Página creada para Diana con animaciones ✨</p>
+  </footer>
+</body>
+</html>
